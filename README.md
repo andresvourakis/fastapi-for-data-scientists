@@ -1,5 +1,9 @@
 # FastAPI for Data Scientists: Hands-On Exercise
 
+Companion repo for **["FastAPI for Data Scientists: How to Turn Your Model into a
+Real Service"](https://read.futureproofds.com/p/fastapi-for-model-serving-the-standard)**,
+article 4 of 5 in the **Engineering Skills for Data Scientists** series.
+
 A small, runnable companion to the article. You'll take a tiny churn model, wrap
 it in a FastAPI service, call it for a real prediction, and add one endpoint
 yourself. Budget about **10-20 minutes**.
